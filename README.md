@@ -365,4 +365,4 @@ This is a static frontend and can be deployed anywhere that hosts static assets:
 
 ## 13) Credits / notes
 
-This repository includes scaffolding that matches a Lovable + shadcn project template and is intended to be iterated on through either Lovable or a local IDE.
+This repository includes scaffolding that matches a shadcn project template and is intended to be iterated on through a local IDE.
