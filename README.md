@@ -326,7 +326,6 @@ npm run lint
 
 This is a static frontend and can be deployed anywhere that hosts static assets:
 - Vite build output (commonly `dist/`)
-- Lovable’s “Share → Publish” flow (as referenced in README)
 
 ---
 
