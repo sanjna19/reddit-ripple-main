@@ -38,7 +38,7 @@ export function ContentCard({ thread, className }: ContentCardProps) {
           <QualityBadge score={thread.totalQualityScore} />
         </div>
       </CardHeader>
-      
+
       <CardContent className="space-y-4">
         {/* Main Post */}
         <div className="space-y-2">
@@ -49,7 +49,7 @@ export function ContentCard({ thread, className }: ContentCardProps) {
             {post.content}
           </p>
         </div>
-        
+
         {/* Engagement Predictions */}
         <div className="flex items-center gap-4 text-xs text-muted-foreground">
           <div className="flex items-center gap-1">
@@ -66,7 +66,7 @@ export function ContentCard({ thread, className }: ContentCardProps) {
             </Badge>
           )}
         </div>
-        
+
         {/* Replies Toggle */}
         {replies.length > 0 && (
           <button
@@ -81,7 +81,7 @@ export function ContentCard({ thread, className }: ContentCardProps) {
             <span>{replies.length} planned {replies.length === 1 ? 'reply' : 'replies'}</span>
           </button>
         )}
-        
+
         {/* Replies */}
         {isExpanded && (
           <div className="space-y-3 pl-4 border-l-2 border-border animate-fade-in">
@@ -103,7 +103,7 @@ function ReplyCard({ reply, isNested }: { reply: ContentPost; isNested: boolean 
           <PersonaAvatar persona={reply.persona} size="sm" />
           <span className="text-sm font-medium text-foreground">{reply.persona.name}</span>
           <span className="text-xs text-muted-foreground">
-            +{Math.round((new Date(reply.scheduledTime).getTime() - Date.now()) / 60000)} mins
+            {format(new Date(reply.scheduledTime), 'EEE, MMM d · h:mm a')}
           </span>
         </div>
         <QualityBadge score={reply.qualityScore} className="text-xs" />
